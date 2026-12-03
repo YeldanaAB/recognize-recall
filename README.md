@@ -56,6 +56,69 @@ Students can then test themselves, submit answers, receive detailed feedback, an
 
 *The stack and integrations are planned; components will be added as development progresses.*
 
+## Project Structure
+
+```text
+recognize-recall/
+│
+├── frontend/                         # Next.js + React + TypeScript
+│   ├── public/                       # Images, icons, static assets
+│   │
+│   ├── src/
+│   │   ├── app/                      # Pages and routing
+│   │   │   ├── page.tsx              # Homepage
+│   │   │   ├── layout.tsx            # Root layout
+│   │   │   ├── globals.css           # Global styles
+│   │   │   ├── dashboard/            # Student dashboard
+│   │   │   ├── study/                # Study sessions
+│   │   │   ├── practice/             # Practice exercises
+│   │   │   ├── progress/             # Progress tracking
+│   │   │   └── settings/             # User settings
+│   │   │
+│   │   ├── components/               # Reusable UI components
+│   │   │   ├── ui/
+│   │   │   ├── dashboard/
+│   │   │   ├── editor/
+│   │   │   └── upload/
+│   │   │
+│   │   ├── hooks/                    # Custom React hooks
+│   │   ├── lib/                      # Frontend utilities
+│   │   └── types/                    # TypeScript types
+│   │
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── ...
+│
+├── backend/                          # Python + FastAPI
+│   ├── app/
+│   │   ├── main.py                   # Backend entry point
+│   │   ├── api/                      # API routes and endpoints
+│   │   │   ├── routes/
+│   │   │   └── dependencies.py
+│   │   │
+│   │   ├── core/                     # Configuration and security
+│   │   ├── models/                   # Database models
+│   │   ├── schemas/                  # Request/response schemas
+│   │   ├── services/
+│   │   │   ├── ai/                   # AI provider integrations
+│   │   │   ├── generation/           # Question generation
+│   │   │   └── evaluation/           # Answer evaluation
+│   │   │
+│   │   ├── database/                 # Database connection
+│   │   └── utils/                    # Helper functions
+│   │
+│   ├── tests/                        # Backend tests
+│   ├── requirements.txt
+│   └── .env.example
+│
+├── docs/                             # Project documentation
+│
+├── .gitignore
+└── README.md
+```
+
+*Note: This represents the planned project architecture. Directories and files will be added as development progresses.*
+
 ## How It Works
 
 1. A student uploads their study material.
